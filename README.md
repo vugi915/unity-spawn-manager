@@ -1,6 +1,6 @@
 ## 📖 Description:
 
-This repository contains a script template for creating a manager.
+This repository contains a script template for creating a spawn manager.
 
 ### Using:
 
